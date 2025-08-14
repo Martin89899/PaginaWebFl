@@ -1,0 +1,10 @@
+body{
+    background-image: url("../img/fondoWeb.png");
+}
+.LoginUsuario{
+    margin-top: 15%;
+    margin-left: 20px;
+    margin-right: 20px;
+    color: black;
+    background-color: rgb(76, 146, 19);
+}
